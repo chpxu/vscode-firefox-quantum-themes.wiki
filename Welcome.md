@@ -1,1 +1,0 @@
-Welcome to the Firefox Quantum Theme wiki for VSCode. Here you'll find all the information required for customisation and contributing to this repository, as well as the roadmap and plans for future updates. 
