@@ -29,8 +29,8 @@ Like mentioned, this theme is open source. I love seeing issues and pull request
 5. When you think you're ready, save and commit to your `fork's` master branch.
 6. Then open a pull request against my repo, and I'll come to check on it from time to time
 7. I'll leave comments on anything that should be changed
- - Could be related to my coding style (though I'll usually edit your request directly)
- - I've experimented and found an issue
- - Have further questions about the change
+  - Could be related to my coding style (though I'll usually edit your request directly)
+  - I've experimented and found an issue
+  - Have further questions about the change
 
 Thanks for considering, or even just looking at my theme!
