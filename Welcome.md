@@ -31,6 +31,3 @@ Firefox Quantum Themes are open source, meaning you are free to open issues and 
 - Use in themes
 
 For more detailed information in using and contributing, see [Contributing]()
-
-Current Beta: Beta-1.0.0-8
-Current Version: 1.0.1
